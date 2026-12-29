@@ -1,0 +1,36 @@
+apiVersion: v1
+data:
+  prices.json: |
+    {
+      "date": "2026-11-17",
+      "unit": "ct/kWh",
+      "prices": [
+        {"hour": "00:00", "price": 27.4},
+        {"hour": "01:00", "price": 26.3},
+        {"hour": "02:00", "price": 25.6},
+        {"hour": "03:00", "price": 25.1},
+        {"hour": "04:00", "price": 25.4},
+        {"hour": "05:00", "price": 26.9},
+        {"hour": "06:00", "price": 30.2},
+        {"hour": "07:00", "price": 34.8},
+        {"hour": "08:00", "price": 35.6},
+        {"hour": "09:00", "price": 32.9},
+        {"hour": "10:00", "price": 30.7},
+        {"hour": "11:00", "price": 29.4},
+        {"hour": "12:00", "price": 28.8},
+        {"hour": "13:00", "price": 28.5},
+        {"hour": "14:00", "price": 29.6},
+        {"hour": "15:00", "price": 31.8},
+        {"hour": "16:00", "price": 35.2},
+        {"hour": "17:00", "price": 39.4},
+        {"hour": "18:00", "price": 40.1},
+        {"hour": "19:00", "price": 37.6},
+        {"hour": "20:00", "price": 33.9},
+        {"hour": "21:00", "price": 31.2},
+        {"hour": "22:00", "price": 29.5},
+        {"hour": "23:00", "price": 28.3}
+      ]
+    }
+kind: ConfigMap
+metadata:
+  name: prices
