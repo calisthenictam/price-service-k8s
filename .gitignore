@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local secrets and cluster access: never commit these
+.env
+kubeconfig
+*.kubeconfig
+
+# OS and editors
+.DS_Store
+.idea/
+.vscode/
